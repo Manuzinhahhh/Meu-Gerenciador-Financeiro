@@ -2,7 +2,14 @@ import 'dart:io';
 
 import 'package:meu_gerenciador_financeiro/gerenciador_financeiro.dart';
 
+void configurarUtf8() {
+  if (Platform.isWindows) {
+    stdout.encoding = systemEncoding;
+  }
+}
+
 void main() async {
+  configurarUtf8();
   final gerenciador = GerenciadorFinanceiro();
 
   int opcao = 0;

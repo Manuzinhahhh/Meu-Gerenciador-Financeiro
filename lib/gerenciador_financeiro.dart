@@ -172,9 +172,9 @@ Categoria: ${movimentacao.categoria}
 
     print('\n========== RESUMO FINANCEIRO ==========');
 
-    print('Total de receitas: R\$ ${totalReceitas.toStringAsFixed(2)}');
-    print('Total de despesas: R\$ ${totalDespesas.toStringAsFixed(2)}');
-    print('Saldo disponível: R\$ ${saldo.toStringAsFixed(2)}');
+    print('Total de receitas: ${formatarMoeda(totalReceitas)}');
+    print('Total de despesas: ${formatarMoeda(totalDespesas)}');
+    print('Saldo disponível: ${formatarMoeda(saldo)}');
 
     print('\nGASTOS POR CATEGORIA:');
 
