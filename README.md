@@ -71,7 +71,7 @@ git clone https://github.com/Manuzinhahhh/Meu-Gerenciador-Financeiro.git
 **2.** Entre na pasta do projeto:
 
 ```bash
-cd Meu-Gerenciador-Financeiro
+cd Meu_Gerenciador_Financeiro
 ```
 
 **3.** Instale as dependências:
