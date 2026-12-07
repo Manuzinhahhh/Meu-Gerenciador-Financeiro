@@ -1,11 +1,21 @@
 
 class Movimentacao {
+  // Identificador único da movimentação.
   final int id;
+
+  // Descrição da movimentação.
   final String descricao;
+
+  // Valor financeiro da movimentação.
   final double valor;
+
+  // Tipo da movimentação: Receita ou Despesa.
   final String tipo;
+
+  // Categoria da movimentação.
   final String categoria;
 
+  // Construtor da classe.
   Movimentacao({
     required this.id,
     required this.descricao,
@@ -14,3 +24,4 @@ class Movimentacao {
     required this.categoria,
   });
 }
+

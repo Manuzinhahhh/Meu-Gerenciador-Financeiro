@@ -1,5 +1,7 @@
+
 import 'movimentacao.dart';
 
+// Formata os valores no padrão brasileiro.
 String formatarMoeda(double valor) {
   String valorFormatado = valor.abs().toStringAsFixed(2);
 
@@ -30,6 +32,7 @@ class GerenciadorFinanceiro {
 
   int proximoId = 1;
 
+  // Cadastra uma nova receita ou despesa.
   void cadastrarMovimentacao({
     required String descricao,
     required double valor,
@@ -59,9 +62,10 @@ class GerenciadorFinanceiro {
     movimentacoes.add(movimentacao);
     proximoId++;
 
-    print('Movimentação cadastrada com sucesso!');
+    print('\nMovimentação cadastrada com sucesso!');
   }
 
+  // Lista todas as movimentações cadastradas.
   void listarMovimentacoes() {
     if (movimentacoes.isEmpty) {
       print('\nNenhuma movimentação cadastrada.');
@@ -74,7 +78,7 @@ class GerenciadorFinanceiro {
       print('''
 ID: ${movimentacao.id}
 Descrição: ${movimentacao.descricao}
-Valor: R\$ ${movimentacao.valor.toStringAsFixed(2)}
+Valor: ${formatarMoeda(movimentacao.valor)}
 Tipo: ${movimentacao.tipo}
 Categoria: ${movimentacao.categoria}
 ------------------------------------
@@ -82,6 +86,7 @@ Categoria: ${movimentacao.categoria}
     }
   }
 
+  // Filtra as movimentações por tipo.
   void filtrarPorTipo(String tipo) {
     final resultado = movimentacoes
         .where(
@@ -106,6 +111,7 @@ Categoria: ${movimentacao.categoria}
     }
   }
 
+  // Filtra as movimentações por categoria.
   void filtrarPorCategoria(String categoria) {
     final resultado = movimentacoes
         .where(
@@ -126,11 +132,12 @@ Categoria: ${movimentacao.categoria}
         'ID: ${movimentacao.id} | '
         '${movimentacao.descricao} | '
         'Tipo: ${movimentacao.tipo} | '
-        'R\$ ${movimentacao.valor.toStringAsFixed(2)}',
+        '${formatarMoeda(movimentacao.valor)}',
       );
     }
   }
 
+  // Remove uma movimentação pelo ID.
   void removerMovimentacao(int id) {
     final indice = movimentacoes.indexWhere(
       (movimentacao) => movimentacao.id == id,
@@ -146,6 +153,7 @@ Categoria: ${movimentacao.categoria}
     print('\nMovimentação removida com sucesso!');
   }
 
+  // Calcula e apresenta o resumo financeiro.
   Future<void> resumoFinanceiro() async {
     print('\nCarregando resumo financeiro...');
 
