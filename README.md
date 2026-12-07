@@ -1,51 +1,46 @@
 # 💰 Meu Gerenciamento Financeiro
 
-## 📌 Sobre o projeto
+##  Sobre o projeto
 
 O **Meu Gerenciamento Financeiro** é uma aplicação desenvolvida em Dart, executada pelo terminal, com o objetivo de auxiliar no controle e na organização das finanças pessoais.
 
 O sistema permite cadastrar receitas e despesas, consultar movimentações, realizar filtros e acompanhar o saldo financeiro, proporcionando uma visão mais clara da situação financeira do usuário.
 
-## 🎯 Objetivo
+##  Meu Gerenciamento Financeiro
 
-Desenvolver uma aplicação simples e interativa que permita gerenciar movimentações financeiras, aplicando conceitos de programação e orientação a objetos utilizando a linguagem Dart.
+##  Sobre o projeto
 
-## 👩‍💻 Informações do projeto
+O **Meu Gerenciamento Financeiro** é um sistema desenvolvido em Dart que permite ao usuário controlar suas receitas e despesas por meio do terminal do computador.
 
-- **Nome do projeto:** Meu Gerenciamento Financeiro
-- **Nome:** Emanuelly Montelo dos Santos 
-- **Trilha:** Desenvolvimento Mobile
-- **Linguagem:** Dart
-- **Execução:** Terminal do computador
+O projeto foi desenvolvido individualmente como parte do desafio da Trilha de Desenvolvimento Mobile.
 
-## ⚙️ Funcionalidades
+##  Objetivo
 
-O sistema possui as seguintes funcionalidades:
+Criar uma aplicação simples para ajudar no controle financeiro pessoal, permitindo registrar movimentações, consultar informações e acompanhar o saldo disponível.
 
-- **Cadastro de movimentações:** permite registrar receitas e despesas.
-- **Listagem:** apresenta todas as movimentações cadastradas.
-- **Filtro por tipo:** permite consultar somente receitas ou despesas.
-- **Filtro por categoria:** facilita a localização de movimentações por categoria.
-- **Remoção:** permite excluir movimentações utilizando seu ID.
-- **Resumo financeiro:** calcula automaticamente o total de receitas, despesas e saldo disponível.
-- **Gastos por categoria:** organiza as despesas de acordo com suas categorias.
+##  Funcionalidades
 
-## 🛠️ Tecnologias e conceitos utilizados
+- Cadastrar receitas e despesas.
+- Listar todas as movimentações cadastradas.
+- Filtrar movimentações por tipo ou categoria.
+- Remover movimentações pelo ID.
+- Consultar o resumo financeiro.
+- Calcular o total de receitas e despesas.
+- Exibir o saldo disponível.
+- Mostrar os gastos separados por categoria.
+- Validar informações inseridas pelo usuário.
 
-Durante o desenvolvimento foram aplicados os seguintes conceitos:
+##  Tecnologias e conceitos utilizados
 
-- Linguagem Dart.
-- Programação Orientada a Objetos (POO).
-- Classes e objetos.
-- List e Map.
-- Funções e métodos.
-- Estruturas condicionais e de repetição.
-- Tratamento de exceções (`try/catch`).
-- Validação de dados.
-- Programação assíncrona (`Future`, `async` e `await`).
-- Simulação de espera com `Future.delayed`.
+- **Dart:** linguagem de programação utilizada no desenvolvimento.
+- **Programação Orientada a Objetos (POO):** organização do código em classes.
+- **List e Map:** armazenamento e organização das movimentações.
+- **Funções e métodos:** separação das responsabilidades do sistema.
+- **Async e Await:** execução de operações assíncronas.
+- **Future.delayed:** simulação de carregamento do resumo financeiro.
+- **Tratamento de erros:** validação de entradas inválidas.
 
-## 📂 Estrutura do projeto
+##  Estrutura do projeto
 
 ```text
 Meu_Gerenciador_Financeiro/
@@ -65,68 +60,64 @@ Meu_Gerenciador_Financeiro/
 └── README.md
 ```
 
-## ▶️ Como executar o projeto
+##  Como executar o projeto
 
-### 1. Pré-requisito
-
-É necessário ter o Dart SDK instalado no computador.
-
-### 2. Clonar o repositório
+**1.** Clone o repositório:
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone https://github.com/Manuzinhahhh/Meu-Gerenciador-Financeiro.git
 ```
 
-### 3. Entrar na pasta do projeto
+**2.** Entre na pasta do projeto:
 
 ```bash
-cd Meu_Gerenciador_Financeiro
+cd Meu-Gerenciador-Financeiro
 ```
 
-### 4. Instalar as dependências
+**3.** Instale as dependências:
 
 ```bash
 dart pub get
 ```
 
-### 5. Executar a aplicação
+**4.** Execute o programa:
 
 ```bash
 dart run
 ```
 
-## 🧪 Testes e análise
+##  Testes
 
-Para verificar possíveis problemas no código, utilize:
+Para analisar o código:
 
 ```bash
 dart analyze
 ```
 
-Para executar os testes automatizados:
+Para executar os testes:
 
 ```bash
 dart test
 ```
 
-## 💾 Armazenamento dos dados
+##  Armazenamento
 
-As movimentações são armazenadas em memória durante a execução do programa. Portanto, os dados não são salvos permanentemente e são perdidos quando a aplicação é encerrada.
+As movimentações são armazenadas temporariamente em memória durante a execução do programa. Ao encerrar o sistema, os dados não ficam salvos.
 
-## 🤖 Utilização de Inteligência Artificial
+##  Utilização de Inteligência Artificial
 
-A Inteligência Artificial foi utilizada como ferramenta de apoio durante o desenvolvimento do projeto, auxiliando na compreensão dos conceitos da linguagem Dart, na organização do código, na identificação de possíveis erros e na elaboração de testes.
+A Inteligência Artificial foi utilizada como ferramenta de apoio durante o desenvolvimento, auxiliando na compreensão dos conceitos de Dart, organização do código, identificação de possíveis erros e melhoria das funcionalidades.
 
-As sugestões recebidas foram analisadas, adaptadas e aplicadas ao projeto de acordo com os requisitos do desafio.
+As sugestões foram analisadas, adaptadas e testadas durante a construção do projeto, permitindo compreender melhor o funcionamento do sistema.
 
-A aplicação foi executada e verificada por meio dos comandos `dart analyze` e `dart test`, além de testes práticos no terminal.
+##  Desenvolvedora
 
-## 📚 Considerações finais
+**Emanuelly Montelo dos Santos**
 
-O desenvolvimento deste projeto proporcionou a aplicação prática dos conhecimentos adquiridos na trilha de Desenvolvimento Mobile, permitindo trabalhar com a linguagem Dart, orientação a objetos, estruturas de dados, validações e programação assíncrona.
-
-Além disso, o projeto contribuiu para o desenvolvimento do raciocínio lógico e da capacidade de solucionar problemas por meio da programação.
+- Projeto individual.
+- Trilha: Desenvolvimento Mobile.
+- Linguagem: Dart.
 
 ---
 
-
+Desenvolvido como parte do Desafio 3 — Meu Gerenciador Financeiro. 
