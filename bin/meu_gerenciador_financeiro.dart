@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'dart:convert'; 
 
 import 'package:meu_gerenciador_financeiro/gerenciador_financeiro.dart';
 
@@ -10,6 +11,8 @@ void configurarUtf8() {
 
 void main() async {
   configurarUtf8();
+  stdout.encoding = utf8;
+
   final gerenciador = GerenciadorFinanceiro();
 
   int opcao = 0;
