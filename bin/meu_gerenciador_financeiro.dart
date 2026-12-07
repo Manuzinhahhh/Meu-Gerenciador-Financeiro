@@ -186,7 +186,7 @@ void main() async {
           print('\nOpção inválida! Tente novamente.');
       }
     } catch (e) {
-      print('\nEntrada inválida! Digite uma opção válida.');
+      print('\nNão foi possível realizar a operação: $e');
     }
   }
 }
