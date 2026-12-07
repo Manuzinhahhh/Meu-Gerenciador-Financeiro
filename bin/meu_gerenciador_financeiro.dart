@@ -1,4 +1,3 @@
-
 import 'dart:io';
 import 'dart:convert';
 
@@ -52,21 +51,18 @@ void main() async {
 
       // Verifica qual opção foi escolhida pelo usuário.
       switch (opcao) {
-
         // OPÇÃO 1: CADASTRAR MOVIMENTAÇÃO.
         case 1:
           print('\n========== NOVA MOVIMENTAÇÃO ==========');
 
           // Solicita a descrição da movimentação.
           stdout.write('Digite a descrição: ');
-          String descricao =
-              stdin.readLineSync(encoding: utf8) ?? '';
+          String descricao = stdin.readLineSync(encoding: utf8) ?? '';
 
           // Solicita o valor e permite utilizar vírgula ou ponto decimal.
           stdout.write('Digite o valor: ');
           double valor = double.parse(
-            (stdin.readLineSync(encoding: utf8) ?? '')
-                .replaceAll(',', '.'),
+            (stdin.readLineSync(encoding: utf8) ?? '').replaceAll(',', '.'),
           );
 
           // Apresenta as opções de tipo de movimentação.
@@ -74,9 +70,7 @@ void main() async {
           print('2 - Despesa');
 
           stdout.write('Escolha o tipo: ');
-          int tipoOpcao = int.parse(
-            stdin.readLineSync() ?? '',
-          );
+          int tipoOpcao = int.parse(stdin.readLineSync() ?? '');
 
           // Variável que armazenará o tipo escolhido.
           String tipo;
@@ -94,8 +88,7 @@ void main() async {
 
           // Solicita a categoria da movimentação.
           stdout.write('Digite a categoria: ');
-          String categoria =
-              stdin.readLineSync(encoding: utf8) ?? '';
+          String categoria = stdin.readLineSync(encoding: utf8) ?? '';
 
           // Envia os dados para o método responsável pelo cadastro.
           gerenciador.cadastrarMovimentacao(
@@ -122,9 +115,7 @@ void main() async {
           print('2 - Filtrar por categoria');
 
           stdout.write('\nEscolha uma opção: ');
-          int filtroOpcao = int.parse(
-            stdin.readLineSync() ?? '',
-          );
+          int filtroOpcao = int.parse(stdin.readLineSync() ?? '');
 
           // Verifica se o usuário deseja filtrar por tipo.
           if (filtroOpcao == 1) {
@@ -132,9 +123,7 @@ void main() async {
             print('2 - Despesa');
 
             stdout.write('Escolha o tipo: ');
-            int tipoFiltro = int.parse(
-              stdin.readLineSync() ?? '',
-            );
+            int tipoFiltro = int.parse(stdin.readLineSync() ?? '');
 
             // Executa o filtro de acordo com o tipo escolhido.
             if (tipoFiltro == 1) {
@@ -145,13 +134,12 @@ void main() async {
               print('Tipo inválido!');
             }
 
-          // Verifica se o usuário deseja filtrar por categoria.
+            // Verifica se o usuário deseja filtrar por categoria.
           } else if (filtroOpcao == 2) {
             stdout.write('Digite a categoria: ');
 
             // Lê o nome da categoria utilizando UTF-8.
-            String categoriaFiltro =
-                stdin.readLineSync(encoding: utf8) ?? '';
+            String categoriaFiltro = stdin.readLineSync(encoding: utf8) ?? '';
 
             // Verifica se a categoria foi preenchida.
             if (categoriaFiltro.trim().isEmpty) {
@@ -193,12 +181,6 @@ void main() async {
                 SOBRE O MEU GERENCIAMENTO FINANCEIRO
           ================================================
 
-         DESCRIÇÃO:
-         Este sistema foi desenvolvido para ajudar
-         no controle e na organização das finanças
-         pessoais, permitindo acompanhar receitas,
-         despesas e saldo disponível.
-
          OBJETIVO:
          Facilitar o gerenciamento financeiro,
          proporcionando uma visão mais clara sobre
@@ -213,26 +195,18 @@ void main() async {
          [6] Cálculo automático do saldo.
          [7] Gastos organizados por categoria.
 
-         TECNOLOGIAS E CONCEITOS:
-         - Linguagem Dart.
-         - Orientação a objetos.
-         - List e Map.
-         - Funções e estruturas de repetição.
-         - Programação assíncrona (Future, async e await).
-         - Tratamento de erros e validação de dados.
-
          INFORMAÇÕES DO PROJETO:
          Nome: Meu Gerenciamento Financeiro
-         Desenvolvido individualmente.
          Trilha: Desenvolvimento Mobile.
          Plataforma: Terminal do computador.
+         Linguagem utilizada: Linguagem Dart
 
          OBSERVAÇÃO:
          As movimentações ficam armazenadas em memória
          durante a execução do programa.
 
          ================================================
-               Obrigada por utilizar nosso sistema!
+               Obrigada por utilizar meu sistema!
          ================================================
           ''');
           break;
@@ -247,7 +221,7 @@ void main() async {
           print('\nOpção inválida! Tente novamente.');
       }
 
-    // Captura erros, como entradas que não podem ser convertidas em números.
+      // Captura erros, como entradas que não podem ser convertidas em números.
     } catch (e) {
       print('\nNão foi possível realizar a operação: $e');
     }

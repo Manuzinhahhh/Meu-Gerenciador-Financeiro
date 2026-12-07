@@ -110,7 +110,6 @@ As sugestões foram analisadas, adaptadas e testadas durante a construção do p
 
 **Emanuelly Montelo dos Santos**
 
-- Projeto individual.
 - Trilha: Desenvolvimento Mobile.
 - Linguagem: Dart.
 
