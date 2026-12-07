@@ -1,46 +1,42 @@
-#  Meu Gerenciador Financeiro
+# 💰 Meu Gerenciador Financeiro
 
-##  Sobre o projeto
+## Sobre o projeto
 
-O **Meu Gerenciador Financeiro** é uma aplicação desenvolvida em Dart, executada pelo terminal, com o objetivo de auxiliar no controle e na organização das finanças pessoais.
+O **Meu Gerenciador Financeiro** é uma aplicação desenvolvida em Dart, executada diretamente pelo terminal do computador, com o objetivo de auxiliar no controle e na organização das finanças pessoais.
 
-O sistema permite cadastrar receitas e despesas, consultar movimentações, realizar filtros e acompanhar o saldo financeiro, proporcionando uma visão mais clara da situação financeira do usuário.
+O projeto foi desenvolvido individualmente como parte do Desafio 3 da Trilha de Desenvolvimento Mobile.
 
-##  Meu Gerenciador Financeiro
+## Objetivo
 
-##  Sobre o projeto
+Criar uma aplicação simples para ajudar no controle financeiro pessoal, permitindo registrar receitas e despesas, consultar movimentações e acompanhar o saldo disponível.
 
-O **Meu Gerenciador Financeiro** é um sistema desenvolvido em Dart que permite ao usuário controlar suas receitas e despesas por meio do terminal do computador.
-
-O projeto foi desenvolvido individualmente como parte do desafio da Trilha de Desenvolvimento Mobile.
-
-##  Objetivo
-
-Criar uma aplicação simples para ajudar no controle financeiro pessoal, permitindo registrar movimentações, consultar informações e acompanhar o saldo disponível.
-
-##  Funcionalidades
+## Funcionalidades
 
 - Cadastrar receitas e despesas.
 - Listar todas as movimentações cadastradas.
+- Gerar identificadores únicos para cada movimentação.
 - Filtrar movimentações por tipo ou categoria.
 - Remover movimentações pelo ID.
 - Consultar o resumo financeiro.
 - Calcular o total de receitas e despesas.
-- Exibir o saldo disponível.
+- Exibir o saldo disponível, inclusive quando negativo.
 - Mostrar os gastos separados por categoria.
+- Exibir valores em reais (R$), com duas casas decimais.
 - Validar informações inseridas pelo usuário.
+- Simular o carregamento do resumo financeiro.
 
-##  Tecnologias e conceitos utilizados
+## Tecnologias e conceitos utilizados
 
 - **Dart:** linguagem de programação utilizada no desenvolvimento.
 - **Programação Orientada a Objetos (POO):** organização do código em classes.
 - **List e Map:** armazenamento e organização das movimentações.
 - **Funções e métodos:** separação das responsabilidades do sistema.
 - **Async e Await:** execução de operações assíncronas.
-- **Future.delayed:** simulação de carregamento do resumo financeiro.
-- **Tratamento de erros:** validação de entradas inválidas.
+- **Future e Future.delayed:** simulação de carregamento do resumo financeiro.
+- **Estruturas condicionais e de repetição:** controle do funcionamento do sistema.
+- **Try/Catch:** tratamento de erros e entradas inválidas.
 
-##  Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 Meu_Gerenciador_Financeiro/
@@ -53,40 +49,40 @@ Meu_Gerenciador_Financeiro/
 │   └── movimentacao.dart
 │
 ├── test/
-│   └── gerenciador_financeiro_test.dart
+│   └── meu_gerenciador_financeiro_test.dart
 │
 ├── pubspec.yaml
 ├── pubspec.lock
 └── README.md
 ```
 
-##  Como executar o projeto
+## Como executar o projeto
 
-**1.** Clone o repositório:
+**1. Clone o repositório:**
 
 ```bash
 git clone https://github.com/Manuzinhahhh/Meu-Gerenciador-Financeiro.git
 ```
 
-**2.** Entre na pasta do projeto:
+**2. Entre na pasta do projeto:**
 
 ```bash
-cd Meu_Gerenciador_Financeiro
+cd Meu-Gerenciador-Financeiro
 ```
 
-**3.** Instale as dependências:
+**3. Instale as dependências:**
 
 ```bash
 dart pub get
 ```
 
-**4.** Execute o programa:
+**4. Execute o programa:**
 
 ```bash
 dart run
 ```
 
-##  Testes
+## Testes
 
 Para analisar o código:
 
@@ -94,23 +90,25 @@ Para analisar o código:
 dart analyze
 ```
 
-Para executar os testes:
+Para executar os testes automatizados:
 
 ```bash
 dart test
 ```
 
-##  Armazenamento
+Os testes verificam operações como cadastro de receitas e despesas, validação de dados, remoção de movimentações e execução do resumo financeiro.
+
+## Armazenamento
 
 As movimentações são armazenadas temporariamente em memória durante a execução do programa. Ao encerrar o sistema, os dados não ficam salvos.
 
-##  Utilização de Inteligência Artificial
+## Utilização de Inteligência Artificial
 
 A Inteligência Artificial foi utilizada como ferramenta de apoio durante o desenvolvimento, auxiliando na compreensão dos conceitos de Dart, organização do código, identificação de possíveis erros e melhoria das funcionalidades.
 
 As sugestões foram analisadas, adaptadas e testadas durante a construção do projeto, permitindo compreender melhor o funcionamento do sistema.
 
-##  Desenvolvedora
+## Desenvolvedora
 
 **Emanuelly Montelo dos Santos**
 
@@ -120,4 +118,4 @@ As sugestões foram analisadas, adaptadas e testadas durante a construção do p
 
 ---
 
-Desenvolvido como parte do Desafio 3 — Meu Gerenciador Financeiro. 
+Desenvolvido como parte do **Desafio 3 — Meu Gerenciador Financeiro**.
