@@ -1,16 +1,16 @@
-# 💰 Meu Gerenciamento Financeiro
+#  Meu Gerenciador Financeiro
 
 ##  Sobre o projeto
 
-O **Meu Gerenciamento Financeiro** é uma aplicação desenvolvida em Dart, executada pelo terminal, com o objetivo de auxiliar no controle e na organização das finanças pessoais.
+O **Meu Gerenciador Financeiro** é uma aplicação desenvolvida em Dart, executada pelo terminal, com o objetivo de auxiliar no controle e na organização das finanças pessoais.
 
 O sistema permite cadastrar receitas e despesas, consultar movimentações, realizar filtros e acompanhar o saldo financeiro, proporcionando uma visão mais clara da situação financeira do usuário.
 
-##  Meu Gerenciamento Financeiro
+##  Meu Gerenciador Financeiro
 
 ##  Sobre o projeto
 
-O **Meu Gerenciamento Financeiro** é um sistema desenvolvido em Dart que permite ao usuário controlar suas receitas e despesas por meio do terminal do computador.
+O **Meu Gerenciador Financeiro** é um sistema desenvolvido em Dart que permite ao usuário controlar suas receitas e despesas por meio do terminal do computador.
 
 O projeto foi desenvolvido individualmente como parte do desafio da Trilha de Desenvolvimento Mobile.
 
@@ -46,11 +46,11 @@ Criar uma aplicação simples para ajudar no controle financeiro pessoal, permit
 Meu_Gerenciador_Financeiro/
 │
 ├── bin/
-│   └── meu_gerenciamento_financeiro.dart
+│   └── meu_gerenciador_financeiro.dart
 │
 ├── lib/
-│   ├── movimentacao.dart
-│   └── gerenciador_financeiro.dart
+│   ├── gerenciador_financeiro.dart
+│   └── movimentacao.dart
 │
 ├── test/
 │   └── gerenciador_financeiro_test.dart
