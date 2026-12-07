@@ -4,8 +4,6 @@
 
 O **Meu Gerenciador Financeiro** é uma aplicação desenvolvida em Dart, executada diretamente pelo terminal do computador, com o objetivo de auxiliar no controle e na organização das finanças pessoais.
 
-O projeto foi desenvolvido individualmente como parte do Desafio 3 da Trilha de Desenvolvimento Mobile.
-
 ## Objetivo
 
 Criar uma aplicação simples para ajudar no controle financeiro pessoal, permitindo registrar receitas e despesas, consultar movimentações e acompanhar o saldo disponível.
